@@ -1,0 +1,479 @@
+{
+    "manifest_version": "1.0.23",
+    "title": "UpNext",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/kit.sociolib.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/upnext\/template-kit\/home\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Archive",
+            "screenshot": "screenshots\/archive.jpg",
+            "source": "templates\/archive.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/upnext\/template-kit\/archive\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "archive-blog",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/upnext\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/upnext\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Explore",
+            "screenshot": "screenshots\/explore.jpg",
+            "source": "templates\/explore.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/upnext\/template-kit\/explore\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About",
+            "screenshot": "screenshots\/about.jpg",
+            "source": "templates\/about.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/upnext\/template-kit\/about\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Submit",
+            "screenshot": "screenshots\/submit.jpg",
+            "source": "templates\/submit.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/upnext\/template-kit\/submit\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Subscribe",
+            "screenshot": "screenshots\/subscribe.jpg",
+            "source": "templates\/subscribe.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/upnext\/template-kit\/subscribe\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.jpg",
+            "source": "templates\/contact.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/upnext\/template-kit\/contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Post",
+            "screenshot": "screenshots\/post.jpg",
+            "source": "templates\/post.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/upnext\/template-kit\/post\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact Form",
+            "screenshot": "screenshots\/contact-form.jpg",
+            "source": "templates\/contact-form.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/upnext\/template-kit\/contact-form\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Submit Form",
+            "screenshot": "screenshots\/submit-form.jpg",
+            "source": "templates\/submit-form.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/upnext\/template-kit\/submit-form\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Subscribe Form",
+            "screenshot": "screenshots\/subscribe-form.jpg",
+            "source": "templates\/subscribe-form.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/upnext\/template-kit\/subscribe-form\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "MetForm",
+            "version": "3.9.0",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Qi Addons for Elementor",
+            "version": "1.7.8",
+            "file": "qi-addons-for-elementor\/class-qiaddonsforelementor.php",
+            "author": "Qode Interactive"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.24.4",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "ElementsKit Lite",
+            "version": "3.2.8",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        }
+    ],
+    "images": [
+        {
+            "filename": "16.jpg",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/upnext\/wp-content\/uploads\/sites\/14\/2024\/10\/16.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/explore.json",
+                    "name": "Explore"
+                }
+            ],
+            "filesize": 11094,
+            "dimensions": [
+                300,
+                300
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/V4QMAWRCUE"
+        },
+        {
+            "filename": "17.jpg",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/upnext\/wp-content\/uploads\/sites\/14\/2024\/10\/17.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/explore.json",
+                    "name": "Explore"
+                }
+            ],
+            "filesize": 13665,
+            "dimensions": [
+                300,
+                300
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/V4QMAWRCUE"
+        },
+        {
+            "filename": "14.jpg",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/upnext\/wp-content\/uploads\/sites\/14\/2024\/10\/14.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/explore.json",
+                    "name": "Explore"
+                }
+            ],
+            "filesize": 11206,
+            "dimensions": [
+                300,
+                300
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/V4QMAWRCUE"
+        },
+        {
+            "filename": "15.jpg",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/upnext\/wp-content\/uploads\/sites\/14\/2024\/10\/15.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/explore.json",
+                    "name": "Explore"
+                }
+            ],
+            "filesize": 14431,
+            "dimensions": [
+                300,
+                300
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/V4QMAWRCUE"
+        },
+        {
+            "filename": "27.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/upnext\/wp-content\/uploads\/sites\/14\/2024\/10\/27.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/post.json",
+                    "name": "Post"
+                }
+            ],
+            "filesize": 5584,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/blue-and-black-digital-wallpaper-bKESVqfxass"
+        },
+        {
+            "filename": "45.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/upnext\/wp-content\/uploads\/sites\/14\/2024\/10\/45.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/subscribe.json",
+                    "name": "Subscribe"
+                },
+                {
+                    "source": "templates\/post.json",
+                    "name": "Post"
+                }
+            ],
+            "filesize": 61980,
+            "dimensions": [
+                800,
+                622
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/V4QMAWRCUE"
+        },
+        {
+            "filename": "32.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/upnext\/wp-content\/uploads\/sites\/14\/2024\/10\/32-800x400.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/subscribe.json",
+                    "name": "Subscribe"
+                }
+            ],
+            "filesize": 10874,
+            "dimensions": [
+                1280,
+                640
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/pt-br\/fotografias\/um-close-up-de-um-livro-ciOrTpBQCuk"
+        },
+        {
+            "filename": "thelogo.png",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/upnext\/wp-content\/uploads\/sites\/14\/2024\/10\/thelogo.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                },
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 8926,
+            "dimensions": [
+                369,
+                96
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com"
+        },
+        {
+            "filename": "48.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/upnext\/wp-content\/uploads\/sites\/14\/2024\/10\/48-800x400.webp",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/post.json",
+                    "name": "Post"
+                }
+            ],
+            "filesize": 48994,
+            "dimensions": [
+                1280,
+                640
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/V4QMAWRCUE"
+        },
+        {
+            "filename": "47.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/upnext\/wp-content\/uploads\/sites\/14\/2024\/10\/47-800x450.webp",
+            "templates": [
+                {
+                    "source": "templates\/submit.json",
+                    "name": "Submit"
+                }
+            ],
+            "filesize": 44866,
+            "dimensions": [
+                1280,
+                720
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/V4QMAWRCUE"
+        },
+        {
+            "filename": "49.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/upnext\/wp-content\/uploads\/sites\/14\/2024\/10\/49-800x400.webp",
+            "templates": [
+                {
+                    "source": "templates\/subscribe.json",
+                    "name": "Subscribe"
+                }
+            ],
+            "filesize": 110056,
+            "dimensions": [
+                1280,
+                640
+            ],
+            "image_source": "cc0",
+            "image_urls": "pragyan-goswami-GziKHv-3lVc-unsplash"
+        },
+        {
+            "filename": "42.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/upnext\/wp-content\/uploads\/sites\/14\/2024\/10\/42-800x534.webp",
+            "templates": [
+                {
+                    "source": "templates\/post.json",
+                    "name": "Post"
+                }
+            ],
+            "filesize": 33870,
+            "dimensions": [
+                1000,
+                667
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/a-person-holding-a-cell-phone-and-a-laptop-aR592ujpaFU"
+        }
+    ]
+}
